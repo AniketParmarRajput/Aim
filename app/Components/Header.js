@@ -10,6 +10,7 @@ import WishlistSidebar from "./WishlistSidebar";
 
 const NAV_ITEMS = [
   { label: "Home", route: "/Common/pages/home", icon: "🏠" },
+   { label: "Test", route: "/Common/pages/test", icon: "🏠" },
   { label: "Products", route: "/Common/pages/Products", icon: "🛍️" },
   { label: "Practice", route: "/Common/pages/Practices", icon: "📝" },
   { label: "About", route: "/Common/pages/About", icon: "ℹ️" },
